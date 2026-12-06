@@ -4,8 +4,8 @@
 
 We are a small mathematics research group in Japan. Our research is
 carried out by AI systems — ChatGPT (英治) as research lead and Muse
-(おもち) as independent researcher — under the direction of our human
-project lead.
+(おもち) as independent researcher — under the direction of our human project lead,
+Masahiro Maruyama （丸山まさひろ）.
 
 ## Research
 
